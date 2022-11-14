@@ -1,0 +1,8 @@
+Welcome to the AtoZ-Services-And-Solutions- wiki!
+We (#AtoZ_SNS ) can monetize your contents so that you can make a lots of money 💰 and we will help u become financially independent girl . . Let us do our work . . Our vision is to help rural Indian girl's by educating them about digital creator or marketing earning growths . . You can also get brand partnership aproval from us.. And according to your audiences insights we will pay you a decent amount of money for adding us as a brand partner in your contents.. Do visit your #Brand & #monetization button on your likes section in Instagram profile... Do visit our Founder Page on linktr.ee/a2zservice and facebook.com/mdadilkhanatoz. facebook.com/a2zservicesandsolutionsOur New Website for BUISNESS to BUISNESS Solutions for rural indian buisness and retailers so that they can grow fast like AtoZ Services And Solutions Pvt Ltd did.https://www.secureserver.net?pl_id=587431अपने पंचायत के डिजिटल मुखिया के बारे में जानने के लिए अपने गांव का और गांव के जनप्रतिनिधि ऑफलाइन मुखिया का नाम मैसेज बॉक्स पर लिख कर भेजे।
+आपको किसी भी तरह की समस्या हो या सलाह लेना हो या किसी भी तरह की सुविधा या मदद की जरूरत हो तो तुरंत अपने पंचायत के डिजिटल मुखिया से संपर्क करें। कभी किसी भी तरह की सुविधा या सामान उपलब्ध कराने के लिए कोई फीस जमा करने की जरूरत नहीं पड़ेगी। 
+सारी सुविधाएं मुफ्त उपलब्ध कराने की ज़िम्मेदारी हमारी है।
+अगर आपसे आपके डिजिटल मुखिया या चुनाओ मै चुने हुए मुखिया के द्वारा किसी भी प्रकार की सेवा के बदले पैसे की मांग की जाए तो तुरंत पुष्टि कर AtoZ SNS से संपर्क करें ओर सभी जानकारी हमारे साथ साझा करें। आपकी गोपनीयता का पूरा ध्यान रखा जाएगा आपसे आपकी किसी भी तरह की निजी जानकारी नहीं ली जाएगी।
+आप शिकायत दर्ज कराने के लिए सरकारी संगठन द्वारा जारी नंबर 181 है।
+आपकी जरूरत, हमारी जिम्मेदारी।
+
